@@ -1,16 +1,34 @@
 <div align="center">
-  <img src="./assets/hero-orbital.svg" alt="Echo — Local-First AI Systems & MCP Architect" width="100%" />
+  <img src="./assets/creative-banner.svg" alt="Hey, I'm Echo — AI Systems & MCP Developer" width="100%" />
 </div>
-
-<br/>
 
 <div align="center">
-  <img src="./assets/architecture-strip.svg" alt="Three-Layer AI Systems Architecture" width="100%" />
+  <img src="./assets/typing-terminal.svg" alt="Building local-first MCP & cognitive AI cores" width="100%" />
 </div>
 
 <br/>
 
-### Cognitive AI & Agent Infrastructure
+### About Me
+
+I'm **Echo** — an AI Systems & MCP developer building local-first cognitive architectures, autonomous agent tooling, and zero-dependency CI security gates. I care about deterministic software that runs offline without heavy cloud lock-in, fragile dependencies, or bloat.
+
+- **Cognitive & MCP Systems:** Designing local-first MCP orchestration bridges and cognitive cores ([virtually-conscious-ai-program](https://github.com/sniplayergamer-hash/virtually-conscious-ai-program)).
+- **Agent & LLM Infrastructure:** Shipping strict schema/grammar linters, `AGENTS.md` compilers, and `llms.txt` packagers.
+- **Supply-Chain & Security Gates:** Building offline, SARIF-ready CI auditors for SVGs, patches, Python wheels, datasets, and HAR logs.
+
+<br/>
+
+### GitHub Stats & Stack Overview
+
+<div align="center">
+  <img src="./assets/stats-dashboard.svg" alt="Echo GitHub Engineering Stats and Top Languages" width="100%" />
+</div>
+
+<br/>
+
+### Featured Systems
+
+#### Cognitive AI & Agent Tooling
 
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
@@ -22,11 +40,7 @@
 | **[gbnf-gate](https://github.com/sniplayergamer-hash/gbnf-gate)** | Offline static linter, deterministic sampler & AST differ for `llama.cpp` / `XGrammar` / `vLLM` GBNF grammars | `Python` `Action` |
 | **[modelfile-gate](https://github.com/sniplayergamer-hash/modelfile-gate)** | Zero-dependency CLI & GitHub Action to lint Ollama `Modelfile`s for syntax, Go templates, secrets & CI policy | `Node.js` `Action` |
 
-<div align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</div>
-
-### Zero-Dependency Security & Supply-Chain Gates
+#### Zero-Dependency Security & Supply-Chain Gates
 
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
@@ -41,12 +55,22 @@
 
 <br/>
 
+### Languages & Tools
+
 <div align="center">
-  <img src="./assets/stack-matrix.svg" alt="Core Technologies and Engineering Principles" width="100%" />
+  <img src="./assets/tech-stack.svg" alt="Languages, AI Systems, MCP and Security Tooling" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/footer-signal.svg" alt="Echo — Local-First AI Systems & Zero-Dependency Tooling" width="100%" />
+  <img src="./assets/contrib-snake.svg" alt="Animated Contribution Grid Snake" width="100%" />
 </div>
+
+<br/>
+
+<p align="center">
+  <a href="https://github.com/sniplayergamer-hash?tab=repositories"><strong>Explore All Repositories</strong></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:sniplayergamer@gmail.com"><strong>Email</strong></a>
+</p>

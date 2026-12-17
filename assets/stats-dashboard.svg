@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 215" width="1200" height="215" role="img" aria-label="Echo GitHub Engineering Stats and Language Distribution">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+    @keyframes growBar {
+      from { transform: scaleX(0); }
+      to   { transform: scaleX(1); }
+    }
+    .bar { transform-box: fill-box; transform-origin: left center; animation: growBar 1.1s ease-out both; }
+    @media (prefers-reduced-motion: reduce) { .bar { animation: none; } }
+  </style>
+
+  <g transform="translate(0, 0)">
+    <rect x="0.75" y="0.75" width="586.5" height="213.5" rx="14" fill="#0D121D" stroke="#1F2A40" stroke-width="1.5"/>
+    <text x="28" y="36" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#818CF8">GITHUB ENGINEERING OVERVIEW</text>
+    <text x="558" y="36" text-anchor="end" class="mono" font-size="11" fill="#64748B">@sniplayergamer-hash</text>
+
+    <g transform="translate(28, 66)">
+      <text x="0" y="0" class="sans" font-size="13.5" fill="#94A3B8">Open-Source Repositories</text>
+      <text x="530" y="0" text-anchor="end" class="mono" font-size="15" font-weight="700" fill="#F8FAFC">15 Public · MIT</text>
+      <line x1="0" y1="14" x2="530" y2="14" stroke="#192234" stroke-width="1"/>
+    </g>
+
+    <g transform="translate(28, 102)">
+      <text x="0" y="0" class="sans" font-size="13.5" fill="#94A3B8">AI &amp; Agent Infrastructure</text>
+      <text x="530" y="0" text-anchor="end" class="mono" font-size="15" font-weight="700" fill="#67E8F9">7 Flagship Systems</text>
+      <line x1="0" y1="14" x2="530" y2="14" stroke="#192234" stroke-width="1"/>
+    </g>
+
+    <g transform="translate(28, 138)">
+      <text x="0" y="0" class="sans" font-size="13.5" fill="#94A3B8">Zero-Dep Security CI Gates</text>
+      <text x="530" y="0" text-anchor="end" class="mono" font-size="15" font-weight="700" fill="#6EE7B7">8 SARIF / CLI Gates</text>
+      <line x1="0" y1="14" x2="530" y2="14" stroke="#192234" stroke-width="1"/>
+    </g>
+
+    <g transform="translate(28, 174)">
+      <text x="0" y="0" class="sans" font-size="13.5" fill="#94A3B8">Core Engineering Principle</text>
+      <text x="530" y="0" text-anchor="end" class="mono" font-size="13.5" font-weight="600" fill="#E2E8F0">Local-First · Offline · Zero-Dep</text>
+    </g>
+  </g>
+
+  <g transform="translate(612, 0)">
+    <rect x="0.75" y="0.75" width="586.5" height="213.5" rx="14" fill="#0D121D" stroke="#1F2A40" stroke-width="1.5"/>
+    <text x="28" y="36" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#22D3EE">TOP LANGUAGES &amp; STACK</text>
+    <text x="558" y="36" text-anchor="end" class="mono" font-size="11" fill="#64748B">ACTIVE REPOS</text>
+
+    <g transform="translate(28, 56)">
+      <rect x="0" y="0" width="530" height="10" rx="5" fill="#172033"/>
+      <rect x="0" y="0" width="256" height="10" rx="5" fill="#6366F1" class="bar"/>
+      <rect x="260" y="0" width="206" height="10" rx="2" fill="#22D3EE" class="bar"/>
+      <rect x="470" y="0" width="60" height="10" rx="4" fill="#34D399" class="bar"/>
+    </g>
+
+    <g transform="translate(28, 96)">
+      <circle cx="6" cy="-4" r="5" fill="#6366F1"/>
+      <text x="20" y="0" class="sans" font-size="14" font-weight="600" fill="#F1F5F9">Python</text>
+      <text x="112" y="0" class="sans" font-size="12.5" fill="#94A3B8">Cognitive Cores, MCP, GBNF, Security CLIs</text>
+      <text x="530" y="0" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#A5B4FC">48%</text>
+    </g>
+
+    <g transform="translate(28, 134)">
+      <circle cx="6" cy="-4" r="5" fill="#22D3EE"/>
+      <text x="20" y="0" class="sans" font-size="14" font-weight="600" fill="#F1F5F9">Node.js</text>
+      <text x="112" y="0" class="sans" font-size="12.5" fill="#94A3B8">GitHub Actions, MV3 Extensions, SARIF Auditors</text>
+      <text x="530" y="0" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#67E8F9">40%</text>
+    </g>
+
+    <g transform="translate(28, 172)">
+      <circle cx="6" cy="-4" r="5" fill="#34D399"/>
+      <text x="20" y="0" class="sans" font-size="14" font-weight="600" fill="#F1F5F9">C# / Shell</text>
+      <text x="112" y="0" class="sans" font-size="12.5" fill="#94A3B8">Native Windows Desktop, VR/3D &amp; Automation</text>
+      <text x="530" y="0" text-anchor="end" class="mono" font-size="13.5" font-weight="700" fill="#6EE7B7">12%</text>
+    </g>
+  </g>
+</svg>

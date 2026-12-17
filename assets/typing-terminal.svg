@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 68" width="1200" height="68" role="img" aria-label="Animated typewriter role tagline">
+  <defs>
+    <clipPath id="typeReveal">
+      <rect x="372" y="10" width="464" height="48" class="reveal-bar"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+    @keyframes typeScale {
+      0%   { transform: scaleX(0); }
+      36%  { transform: scaleX(1); }
+      70%  { transform: scaleX(1); }
+      94%  { transform: scaleX(0); }
+      100% { transform: scaleX(0); }
+    }
+
+    @keyframes cursorTrack {
+      0%   { transform: translateX(0px); }
+      36%  { transform: translateX(462px); }
+      70%  { transform: translateX(462px); }
+      94%  { transform: translateX(0px); }
+      100% { transform: translateX(0px); }
+    }
+
+    @keyframes cursorBlink {
+      0%, 49%  { opacity: 1; }
+      50%, 100%{ opacity: 0; }
+    }
+
+    @keyframes showLine1 {
+      0%, 33.32%   { opacity: 1; }
+      33.33%, 100% { opacity: 0; }
+    }
+    @keyframes showLine2 {
+      0%, 33.32%   { opacity: 0; }
+      33.33%, 66.65% { opacity: 1; }
+      66.66%, 100% { opacity: 0; }
+    }
+    @keyframes showLine3 {
+      0%, 66.65%   { opacity: 0; }
+      66.66%, 100% { opacity: 1; }
+    }
+
+    .reveal-bar {
+      transform-origin: 372px 34px;
+      animation: typeScale 5s steps(46, end) infinite;
+    }
+    .cursor-wrap {
+      animation: cursorTrack 5s steps(46, end) infinite;
+    }
+    .cursor-rect {
+      animation: cursorBlink 0.85s steps(1) infinite;
+    }
+    .line1 { animation: showLine1 15s linear infinite; }
+    .line2 { animation: showLine2 15s linear infinite; }
+    .line3 { animation: showLine3 15s linear infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-bar, .cursor-wrap, .cursor-rect, .line1, .line2, .line3 { animation: none; }
+      .reveal-bar { transform: scaleX(1); }
+      .line2, .line3 { opacity: 0; }
+      .cursor-wrap { opacity: 0; }
+    }
+  </style>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="66.5" rx="12" fill="#0B0F19" stroke="#1F2A40" stroke-width="1.5"/>
+
+  <text x="336" y="40" class="mono" font-size="16" font-weight="700" fill="#818CF8">~/</text>
+  <text x="358" y="40" class="mono" font-size="16" font-weight="700" fill="#22D3EE">&gt;</text>
+
+  <g clip-path="url(#typeReveal)">
+    <text x="374" y="40" textLength="460" lengthAdjust="spacing" class="mono line1" font-size="16" font-weight="600" fill="#67E8F9">Building local-first MCP &amp; cognitive AI cores.</text>
+    <text x="374" y="40" textLength="460" lengthAdjust="spacing" class="mono line2" font-size="16" font-weight="600" fill="#A5B4FC">Designing deterministic LLM &amp; agentic tooling.</text>
+    <text x="374" y="40" textLength="460" lengthAdjust="spacing" class="mono line3" font-size="16" font-weight="600" fill="#6EE7B7">Shipping zero-dependency CI security auditors.</text>
+  </g>
+
+  <g class="cursor-wrap">
+    <rect x="375" y="23" width="9" height="22" rx="1.5" fill="#22D3EE" class="cursor-rect"/>
+  </g>
+</svg>
