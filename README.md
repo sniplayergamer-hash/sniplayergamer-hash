@@ -3,6 +3,10 @@
 </div>
 
 <div align="center">
+  <img src="./assets/Gemini_Generated_Gif_aba38c7a58649b85.gif" alt="Echo — Late-Night AI Systems & MCP Workspace" width="100%" />
+</div>
+
+<div align="center">
   <img src="./assets/typing-terminal.svg" alt="Building local-first MCP & cognitive AI cores" width="100%" />
 </div>
 
