@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="Echo Profile Footer">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090B10"/>
+      <stop offset="50%" stop-color="#101521"/>
+      <stop offset="100%" stop-color="#090B10"/>
+    </linearGradient>
+    <linearGradient id="arcGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E5A93B" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#E5A93B" stop-opacity="0.6"/>
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="1200" height="84" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes softPing {
+      0%, 100% { opacity: 0.4; }
+      50%      { opacity: 1; }
+    }
+    .ping { animation: softPing 3s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .ping { animation: none; } }
+  </style>
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="84" fill="url(#footGrad)"/>
+    <path d="M 120 84 Q 600 8 1080 84" fill="none" stroke="url(#arcGrad)" stroke-width="1.4"/>
+    <circle cx="600" cy="46" r="3" fill="#E5A93B" class="ping"/>
+    <text x="600" y="68" text-anchor="middle" class="mono" font-size="11.5" letter-spacing="1.2" fill="#94A3B8">ECHO · LOCAL-FIRST AI SYSTEMS &amp; ZERO-DEPENDENCY TOOLING · MIT OPEN SOURCE</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="82.5" rx="12" fill="none" stroke="#1E2638" stroke-width="1.5"/>
+</svg>

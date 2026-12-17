@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="1200" height="190" role="img" aria-label="Three-layer AI Systems Architecture">
+  <defs>
+    <linearGradient id="archBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B0E15"/>
+      <stop offset="50%" stop-color="#0E131D"/>
+      <stop offset="100%" stop-color="#0B0E15"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+    @keyframes travel1 {
+      0%   { transform: translateX(0px); opacity: 0; }
+      15%  { opacity: 1; }
+      85%  { opacity: 1; }
+      100% { transform: translateX(52px); opacity: 0; }
+    }
+    .pulse1 { animation: travel1 2.4s ease-in-out infinite; }
+    .pulse2 { animation: travel1 2.4s ease-in-out 1.2s infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pulse1, .pulse2 { animation: none; }
+    }
+  </style>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="188.5" rx="14" fill="url(#archBg)" stroke="#1F2738" stroke-width="1.5"/>
+
+  <text x="32" y="34" class="mono" font-size="11" font-weight="600" letter-spacing="1.4" fill="#64748B">SYSTEM ARCHITECTURE · END-TO-END LOCAL-FIRST PIPELINE</text>
+
+  <g transform="translate(32, 52)">
+    <rect width="340" height="110" rx="10" fill="#111622" stroke="#2D2922" stroke-width="1.2"/>
+    <rect x="0" y="0" width="340" height="3" rx="1.5" fill="#E5A93B"/>
+    <text x="20" y="30" class="mono" font-size="11" font-weight="700" letter-spacing="1.1" fill="#E5A93B">01 · COGNITIVE &amp; MCP CORE</text>
+    <text x="20" y="55" class="sans" font-size="15.5" font-weight="700" fill="#F1F5F9">Autonomous Local AI OS</text>
+    <text x="20" y="78" class="sans" font-size="12.5" fill="#94A3B8">LIF connectomes, Active Inference, persistent</text>
+    <text x="20" y="96" class="sans" font-size="12.5" fill="#94A3B8">memory &amp; local MCP orchestration bridges.</text>
+  </g>
+
+  <g transform="translate(372, 107)">
+    <line x1="0" y1="0" x2="58" y2="0" stroke="#2A354D" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <polygon points="58,0 51,-4 51,4" fill="#E5A93B"/>
+    <circle cx="3" cy="0" r="3.5" fill="#FBBF24" class="pulse1"/>
+  </g>
+
+  <g transform="translate(430, 52)">
+    <rect width="340" height="110" rx="10" fill="#111622" stroke="#1E2D40" stroke-width="1.2"/>
+    <rect x="0" y="0" width="340" height="3" rx="1.5" fill="#38BDF8"/>
+    <text x="20" y="30" class="mono" font-size="11" font-weight="700" letter-spacing="1.1" fill="#38BDF8">02 · AGENT &amp; LLM TOOLING</text>
+    <text x="20" y="55" class="sans" font-size="15.5" font-weight="700" fill="#F1F5F9">Deterministic Context &amp; Schemas</text>
+    <text x="20" y="78" class="sans" font-size="12.5" fill="#94A3B8">context-sync · llmstxt-pack · json-mend</text>
+    <text x="20" y="96" class="sans" font-size="12.5" fill="#94A3B8">gbnf-gate · modelfile-gate · agent-xray</text>
+  </g>
+
+  <g transform="translate(770, 107)">
+    <line x1="0" y1="0" x2="58" y2="0" stroke="#2A354D" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <polygon points="58,0 51,-4 51,4" fill="#38BDF8"/>
+    <circle cx="3" cy="0" r="3.5" fill="#38BDF8" class="pulse2"/>
+  </g>
+
+  <g transform="translate(828, 52)">
+    <rect width="340" height="110" rx="10" fill="#111622" stroke="#1D322B" stroke-width="1.2"/>
+    <rect x="0" y="0" width="340" height="3" rx="1.5" fill="#34D399"/>
+    <text x="20" y="30" class="mono" font-size="11" font-weight="700" letter-spacing="1.1" fill="#34D399">03 · ZERO-DEP SECURITY GATES</text>
+    <text x="20" y="55" class="sans" font-size="15.5" font-weight="700" fill="#F1F5F9">Offline CI &amp; Supply-Chain Audits</text>
+    <text x="20" y="78" class="sans" font-size="12.5" fill="#94A3B8">svg-gate · dist-gate · patch-gate · drift-gate</text>
+    <text x="20" y="96" class="sans" font-size="12.5" fill="#94A3B8">gitattr-gate · cssvar-gate · har-safe · SARIF</text>
+  </g>
+</svg>
